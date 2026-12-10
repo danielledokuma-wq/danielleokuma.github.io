@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- Website Template by freewebsitetemplates.com -->
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport">
+	<title>Home - Cosplay Journey</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/mobile.css" media="screen and (max-width : 568px)">
+	<script type="text/javascript" src="js/mobile.js"></script>
+</head>
+<body>
+	<div id="header">
+		<a href="index.html" class="logo">
+			<img src="images/daniellelogo.jpeg" alt="" style="text-align: center; margin: 10px; width:300px; height:100px;">
+		</a>
+		<ul id="navigation">
+			<li class="selected">
+				<a href="ddindex.html">home</a>
+			</li>
+			<li>
+				<a href="ddabout.html">about</a>
+			</li>
+			<li>
+				<a href="ddcosplays.html">cosplays</a>
+			</li>
+			<li>
+				<a href="ddcosplans.html">cosplans</a>
+			</li>
+			<li>
+				<a href="ddcontact.html">contact</a>
+			</li>
+		</ul>
+	</div>
+	<div id="body">
+		<div id="featured">
+			<img src="images/nami1.jpeg" alt="">
+			<div>
+				<h2>Welcome To</h2>
+				<span>My Cosplay Journey!</span>
+				<span><a href= "https://freewebsitetemplates.com/preview/mustacheenthusiast/index.html"> <b> <u> LINK TO ORIGINAL TEMPLATE </b> </u> </a> </span>
+				<span> Click the Link Above! </span>
+			</div>
+		</div>
+		<br> </br>
+		<body>
+		<h2> NEW JAVASCRIPT FUNCTION: </h2>
+			<p id="demo"> Guess Why I Like to Cosplay? (Click the Button for Answer)  </p>
+			<button type="button"
+			onclick= 'document.getElementById("demo").innerHTML = "Because I like to watch Anime!"'>Answer </button>
+		</body>
+		<br> </br>
+		<ul>
+			<li>
+				<a href="ddcosplays.html">
+					<img src="images/clove2.jpeg" alt="" style="margin: 10px; width:300px; height:400px;">
+					<span>Clove/VALORANT</span>
+				</a>
+			</li>
+			<li>
+				<a href="ddcosplays.html">
+					<img src="images/nami2.png" alt="" style="margin: 10px; width:300px; height:400px;">
+					<span>Nami/One Piece</span>
+				</a>
+			</li>
+			<li>
+				<a href="ddcosplays.html">
+					<img src="images/mit1.jpeg" alt="" style="margin: 10px; width:300px; height:400px;">
+					<span>Mitsuri/Demon Slayer</span>
+				</a>
+			</li>
+		</ul>
+	</div>
+	<div id="footer">
+		<div>
+			<p>&copy; 2026 by 25319046 Danielle Diane Okuma</p>
+			<ul>
+				<li>
+					<a href="https://x.com/_xmochiix" id="twitter">twitter</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	 
+	<script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let text;
+            let guest = prompt("Welcome to my website for my cosplay journey! \n what should i call you?", "Please input your name");
+            if (guest == null || guest == "") {
+                text = "Hello there! Welcome to my website";
+            } else if (guest.toLowerCase() === "ozaydin") {
+                text = "Hello Professor Ozaydin! Welcome to my page!";
+            } else if (guest.toLowerCase() === "fatih") {
+                text = "Hello Professor Fatih! Welcome to my page!";
+            } else if (guest.toLowerCase() === "fatih ozaydin") {
+                text = "Hello Professor Fatih! Welcome to my page!";
+            } else if (guest.toLowerCase() === "ozaydin fatih") {
+                text = "Hello Professor Ozaydin! Welcome to my page!";
+            } else {
+                text = "Hello " + guest + "! Welcome to my page!";
+            }
+            document.getElementById("welc").innerHTML = text;
+        });
+    </script>
+</body>
+</html>
